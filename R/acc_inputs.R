@@ -31,6 +31,7 @@ read_lmps_combined <- function() {
   out[]
 }
 
+##No DLAP LMPs were available for 3–5 April 2025; these 72 hours were set to $0/MWh. None is a peak hour under any definition. 
 lmps_with_gap_fill <- function(lmps) {
   price_cols <- names(lmps)[-(1:3)]
   fills <- lapply(seq_len(nrow(LMP_GAP_FILL)), function(i) {

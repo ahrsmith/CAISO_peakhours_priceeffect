@@ -1,6 +1,6 @@
 # Characterizing Peak-Hour Demand Reduction: Wealth Transfers versus Avoided Utility Costs
 
-Code for *Characterizing Peak Hour Demand Reduction: Wealth Transfer versus Avoided Utility Costs* (Smith, Jenn, Kissock; UC Davis Energy and Efficiency Institute).
+Code for *Characterizing Peak Hour Demand Reduction: Wealth Transfers versus Avoided Utility Costs* (Smith, Jenn, Kissock; UC Davis Energy and Efficiency Institute).
 
 ## Requirements
 - R 4.3 or later with data.table, dplyr, tidyr, purrr, readr, readxl, lubridate, stringr, ggplot2, scales, glue, furrr, future, zoo, timeDate, segmented, patchwork, httr.
@@ -28,7 +28,7 @@ python/acc_excel.py      writes inputs into the ACC, recalculates it, loops the 
 | `cat_prices` | quarterly auction settlement prices | CARB |
 | `ra_price_dir` | `<year>_systemRA_prices.csv`, monthly system RA prices | CPUC Resource Adequacy reports |
 | `as_data` | ancillary services cost as share of energy cost by year | CAISO DMM annual reports |
-| `acc_original`, `acc_template` | 2024 ACC electric model (PG&E) and the workbook used for ex-post inputs | CPUC Avoided Cost Calculator, modified version available here: https://doi.org/10.5281/zenodo.25577719 |
+| `acc_original`, `acc_template` | 2024 ACC electric model (PG&E) and the workbook used for ex-post inputs | CPUC Avoided Cost Calculator, original version here: https://www.cpuc.ca.gov/dercosteffectiveness, modified version available here: https://doi.org/10.5281/zenodo.25577719 |
 | `bids_dam_dir`, `bids_cb_dir` | daily DAM public bids and convergence bids | CAISO OASIS public bids |
 | `dam_schedules_existing` | DAM load, generation, import, export schedules | CAISO OASIS, ENE_SLRS |
 
